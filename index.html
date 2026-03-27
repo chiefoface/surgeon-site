@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Plastic Surgery — Board-Certified Plastic & Reconstructive Surgeon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #FAF8F5;
+  --warm-white: #FFFDFB;
+  --charcoal: #2C2C2C;
+  --soft-black: #1A1A1A;
+  --gold: #C4A265;
+  --gold-light: #D4B87A;
+  --sage: #8FA68E;
+  --sage-light: #A8BDA7;
+  --muted: #7A7A7A;
+  --border: #E8E4DF;
+  --section-bg: #F5F2EE;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  color: var(--charcoal);
+  background: var(--warm-white);
+  line-height: 1.7;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Typography ── */
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.section-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1rem;
+  display: block;
+}
+
+/* ── Layout ── */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+section {
+  padding: 7rem 0;
+}
+
+/* ── Navigation ── */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: rgba(255, 253, 251, 0.92);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+nav.scrolled {
+  border-bottom-color: var(--border);
+  box-shadow: 0 1px 20px rgba(0,0,0,0.04);
+}
+
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 72px;
+}
+
+nav .logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--soft-black);
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+nav .logo span { color: var(--gold); }
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  transition: color 0.3s;
+}
+
+nav a:hover { color: var(--charcoal); }
+
+.nav-cta {
+  background: var(--soft-black);
+  color: white !important;
+  padding: 0.6rem 1.5rem;
+  border-radius: 2px;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase;
+  transition: background 0.3s !important;
+}
+
+.nav-cta:hover { background: var(--gold) !important; }
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 5px;
+}
+
+.hamburger span {
+  width: 24px;
+  height: 1.5px;
+  background: var(--charcoal);
+  transition: 0.3s;
+}
+
+/* ── Hero ── */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(165deg, var(--warm-white) 0%, var(--cream) 50%, #EDE9E3 100%);
+  position: relative;
+  overflow: hidden;
+  padding-top: 72px;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  top: -30%;
+  right: -10%;
+  width: 60%;
+  height: 160%;
+  background: radial-gradient(ellipse at center, rgba(196,162,101,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-text h1 {
+  font-size: clamp(2.8rem, 5vw, 4.2rem);
+  line-height: 1.1;
+  color: var(--soft-black);
+  margin-bottom: 1.5rem;
+}
+
+.hero-text h1 em {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--gold);
+}
+
+.hero-text p {
+  font-size: 1.05rem;
+  color: var(--muted);
+  max-width: 480px;
+  margin-bottom: 2.5rem;
+  line-height: 1.8;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: var(--soft-black);
+  color: white;
+  padding: 1rem 2.5rem;
+  text-decoration: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: all 0.3s;
+  border: 1px solid var(--soft-black);
+}
+
+.btn-primary:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+}
+
+.btn-secondary {
+  display: inline-block;
+  color: var(--charcoal);
+  padding: 1rem 2.5rem;
+  text-decoration: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  border: 1px solid var(--border);
+  transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+  border-color: var(--charcoal);
+}
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image-frame {
+  width: 420px;
+  height: 520px;
+  background: linear-gradient(145deg, #E8E4DF, #D8D3CC);
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-image-frame::before {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 2px;
+  z-index: 1;
+}
+
+.placeholder-icon {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeholder-icon svg {
+  width: 48px;
+  height: 48px;
+  opacity: 0.4;
+}
+
+.credential-float {
+  position: absolute;
+  bottom: -20px;
+  left: -30px;
+  background: white;
+  padding: 1.2rem 1.8rem;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.08);
+  border-radius: 3px;
+  z-index: 2;
+}
+
+.credential-float .number {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.credential-float .label {
+  font-size: 0.7rem;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+  margin-top: 0.25rem;
+}
+
+/* ── About ── */
+.about { background: var(--warm-white); }
+
+.about .container {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 6rem;
+  align-items: start;
+}
+
+.about h2 {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  margin-bottom: 1.5rem;
+  color: var(--soft-black);
+}
+
+.about p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.2rem;
+}
+
+.credentials-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.credential-card {
+  padding: 1.5rem;
+  background: var(--cream);
+  border-radius: 3px;
+  border-left: 2px solid var(--gold);
+}
+
+.credential-card h4 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+  color: var(--soft-black);
+}
+
+.credential-card p {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 0;
+}
+
+/* ── Services ── */
+.services { background: var(--section-bg); }
+
+.services-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 4rem;
+}
+
+.services-header h2 {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  color: var(--soft-black);
+  margin-bottom: 1rem;
+}
+
+.services-header p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.service-card {
+  background: var(--warm-white);
+  padding: 2.5rem;
+  border-radius: 4px;
+  transition: all 0.4s;
+  border: 1px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform 0.4s;
+}
+
+.service-card:hover {
+  border-color: var(--border);
+  box-shadow: 0 8px 40px rgba(0,0,0,0.06);
+  transform: translateY(-4px);
+}
+
+.service-card:hover::before { transform: scaleX(1); }
+
+.service-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--cream);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.service-icon svg {
+  width: 22px;
+  height: 22px;
+  stroke: var(--gold);
+  fill: none;
+  stroke-width: 1.5;
+}
+
+.service-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  color: var(--soft-black);
+}
+
+.service-card p {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.service-list {
+  list-style: none;
+  margin-top: 1rem;
+  padding: 0;
+}
+
+.service-list li {
+  font-size: 0.82rem;
+  color: var(--charcoal);
+  padding: 0.4rem 0;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.service-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--gold);
+  transform: translateY(-50%);
+}
+
+/* ── Training Timeline ── */
+.training { background: var(--warm-white); }
+
+.training-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 4rem;
+}
+
+.training-header h2 {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  color: var(--soft-black);
+  margin-bottom: 1rem;
+}
+
+.timeline {
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 24px;
+  bottom: 0;
+  width: 1px;
+  background: var(--border);
+}
+
+.timeline-item {
+  display: flex;
+  gap: 2.5rem;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.timeline-dot {
+  width: 49px;
+  min-width: 49px;
+  display: flex;
+  justify-content: center;
+  padding-top: 0.3rem;
+}
+
+.timeline-dot::after {
+  content: '';
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 2px solid var(--warm-white);
+  box-shadow: 0 0 0 1px var(--gold);
+}
+
+.timeline-content h3 {
+  font-size: 1.2rem;
+  color: var(--soft-black);
+  margin-bottom: 0.3rem;
+}
+
+.timeline-content .institution {
+  font-size: 0.85rem;
+  color: var(--gold);
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+
+.timeline-content p {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ── Approach ── */
+.approach { background: var(--section-bg); }
+
+.approach-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 4rem;
+}
+
+.approach-header h2 {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  color: var(--soft-black);
+  margin-bottom: 1rem;
+}
+
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.approach-item {
+  text-align: center;
+}
+
+.approach-number {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem;
+  font-weight: 300;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.approach-item h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: var(--soft-black);
+}
+
+.approach-item p {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ── Contact ── */
+.contact { background: var(--warm-white); }
+
+.contact .container {
+  max-width: 800px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  color: var(--soft-black);
+  margin-bottom: 1rem;
+}
+
+.contact > .container > p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 3rem;
+}
+
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.contact-card {
+  padding: 2rem 1.5rem;
+  background: var(--cream);
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.contact-card:hover {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.contact-card h4 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: var(--soft-black);
+}
+
+.contact-card p {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.contact-card a {
+  color: var(--gold);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-card a:hover { color: var(--charcoal); }
+
+/* ── Footer ── */
+footer {
+  background: var(--soft-black);
+  color: rgba(255,255,255,0.4);
+  padding: 3rem 0;
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+footer .logo-footer {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 0.5rem;
+}
+
+footer .logo-footer span { color: var(--gold); }
+
+/* ── Animations ── */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Responsive ── */
+@media (max-width: 968px) {
+  .hero .container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 3rem;
+  }
+  .hero-text p { margin: 0 auto 2.5rem; }
+  .hero-buttons { justify-content: center; }
+  .hero-visual { display: none; }
+  .about .container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .services-grid { grid-template-columns: 1fr 1fr; }
+  .contact-cards { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  section { padding: 5rem 0; }
+  .services-grid { grid-template-columns: 1fr; }
+  .approach-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .credentials-grid { grid-template-columns: 1fr; }
+  nav ul { display: none; }
+  nav ul.open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: var(--warm-white);
+    padding: 2rem;
+    border-bottom: 1px solid var(--border);
+    gap: 1.5rem;
+  }
+  .hamburger { display: flex; }
+  .hero-buttons { flex-direction: column; }
+  .btn-primary, .btn-secondary { width: 100%; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav id="navbar">
+  <div class="container">
+    <a href="#" class="logo">Dr<span>.</span> Surgeon</a>
+    <button class="hamburger" onclick="document.querySelector('nav ul').classList.toggle('open')" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#training">Training</a></li>
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#contact" class="nav-cta">Book Consultation</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-text">
+      <span class="section-label">Plastic &amp; Reconstructive Surgery</span>
+      <h1>Restoring Form.<br><em>Renewing</em> Confidence.</h1>
+      <p>Fellowship-trained plastic surgeon specializing in breast reconstruction, hand surgery, and peripheral nerve repair — delivering compassionate, precise care with an international perspective.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary">Book a Consultation</a>
+        <a href="#services" class="btn-secondary">Explore Services</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-image-frame">
+        <div class="placeholder-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+        </div>
+      </div>
+      <div class="credential-float">
+        <div class="number">3</div>
+        <div class="label">Countries Trained</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="fade-in">
+      <span class="section-label">About</span>
+      <h2>Trained Across<br>Three Countries</h2>
+      <p>With advanced surgical training spanning Canada and Australia, I bring a uniquely comprehensive approach to plastic and reconstructive surgery. My practice is built on the belief that exceptional surgical outcomes begin with genuine understanding — of anatomy, of technique, and most importantly, of each patient's goals.</p>
+      <p>From complex breast reconstructions following cancer treatment to delicate peripheral nerve repairs and hand trauma, my training has equipped me to treat the full spectrum of plastic surgery with precision and empathy.</p>
+    </div>
+    <div class="fade-in">
+      <div class="credentials-grid">
+        <div class="credential-card">
+          <h4>Medical Degree</h4>
+          <p>University of Toronto</p>
+        </div>
+        <div class="credential-card">
+          <h4>Residency</h4>
+          <p>Plastic Surgery — McMaster University</p>
+        </div>
+        <div class="credential-card">
+          <h4>Fellowship</h4>
+          <p>Breast, Reconstruction &amp; Skin Cancer — Brisbane, Australia</p>
+        </div>
+        <div class="credential-card">
+          <h4>Specialization</h4>
+          <p>FRCSC — Plastic &amp; Reconstructive Surgery</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="services-header fade-in">
+      <span class="section-label">Services</span>
+      <h2>Areas of Expertise</h2>
+      <p>Comprehensive surgical care across reconstructive and cosmetic disciplines, grounded in fellowship-level training and meticulous technique.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </div>
+        <h3>Breast Surgery</h3>
+        <p>Comprehensive breast procedures combining reconstructive precision with aesthetic artistry.</p>
+        <ul class="service-list">
+          <li>Breast reconstruction (post-mastectomy)</li>
+          <li>Breast reduction</li>
+          <li>Cosmetic breast surgery</li>
+          <li>Revision procedures</li>
+        </ul>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+        </div>
+        <h3>Hand Surgery</h3>
+        <p>Expert management of hand conditions — from acute trauma to planned elective procedures.</p>
+        <ul class="service-list">
+          <li>Traumatic hand injuries</li>
+          <li>Elective hand procedures</li>
+          <li>Tendon &amp; ligament repair</li>
+          <li>Fracture management</li>
+        </ul>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <h3>Peripheral Nerve Surgery</h3>
+        <p>Specialized nerve decompression and repair to restore sensation and function.</p>
+        <ul class="service-list">
+          <li>Carpal tunnel release</li>
+          <li>Cubital tunnel decompression</li>
+          <li>Nerve repair &amp; reconstruction</li>
+          <li>Compression neuropathies</li>
+        </ul>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3>Skin Cancer Surgery</h3>
+        <p>Fellowship-trained skin cancer excision with a focus on oncologic safety and aesthetic outcomes.</p>
+        <ul class="service-list">
+          <li>Wide local excision</li>
+          <li>Reconstruction after Mohs surgery</li>
+          <li>Sentinel lymph node biopsy</li>
+          <li>Complex flap reconstruction</li>
+        </ul>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <h3>Benign Lesion Removal</h3>
+        <p>Expert removal of benign growths with attention to minimal scarring and optimal cosmetic results.</p>
+        <ul class="service-list">
+          <li>Moles (nevi)</li>
+          <li>Lipomas</li>
+          <li>Cysts</li>
+          <li>Other benign skin lesions</li>
+        </ul>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <h3>Reconstructive Surgery</h3>
+        <p>Restoring form and function after trauma, cancer, or congenital conditions.</p>
+        <ul class="service-list">
+          <li>Post-traumatic reconstruction</li>
+          <li>Scar revision</li>
+          <li>Wound management</li>
+          <li>Complex tissue reconstruction</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Training -->
+<section class="training" id="training">
+  <div class="container">
+    <div class="training-header fade-in">
+      <span class="section-label">Training</span>
+      <h2>Education &amp; Training</h2>
+    </div>
+    <div class="timeline fade-in">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Fellowship</h3>
+          <div class="institution">Brisbane, Australia</div>
+          <p>Breast Surgery, Reconstruction &amp; Skin Cancer. Advanced training in oncoplastic techniques and complex reconstructive procedures in one of Australia's premier surgical centres.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Plastic Surgery Residency</h3>
+          <div class="institution">McMaster University</div>
+          <p>Comprehensive training in plastic and reconstructive surgery including microsurgery, hand surgery, craniofacial surgery, and aesthetic procedures.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Doctor of Medicine</h3>
+          <div class="institution">University of Toronto</div>
+          <p>Medical degree from one of Canada's most prestigious medical schools, with a foundation in clinical excellence and evidence-based practice.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Approach -->
+<section class="approach" id="approach">
+  <div class="container">
+    <div class="approach-header fade-in">
+      <span class="section-label">Philosophy</span>
+      <h2>My Approach</h2>
+    </div>
+    <div class="approach-grid fade-in">
+      <div class="approach-item">
+        <div class="approach-number">01</div>
+        <h3>Listen First</h3>
+        <p>Every consultation begins with understanding your unique goals, concerns, and expectations. Your vision guides the surgical plan.</p>
+      </div>
+      <div class="approach-item">
+        <div class="approach-number">02</div>
+        <h3>Precision &amp; Safety</h3>
+        <p>Meticulous surgical technique honed through international training, with patient safety as the non-negotiable foundation.</p>
+      </div>
+      <div class="approach-item">
+        <div class="approach-number">03</div>
+        <h3>Natural Results</h3>
+        <p>Whether reconstructive or cosmetic, the goal is always results that look and feel natural — restoring confidence authentically.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+  <div class="container">
+    <span class="section-label">Contact</span>
+    <h2>Begin Your Consultation</h2>
+    <p>Taking the first step is simple. Reach out to schedule a confidential consultation where we'll discuss your goals and create a personalized plan.</p>
+    <div class="contact-cards">
+      <div class="contact-card">
+        <h4>Phone</h4>
+        <p><a href="tel:+1234567890">(123) 456-7890</a></p>
+      </div>
+      <div class="contact-card">
+        <h4>Email</h4>
+        <p><a href="mailto:info@example.com">info@example.com</a></p>
+      </div>
+      <div class="contact-card">
+        <h4>Location</h4>
+        <p>City, Province, Canada</p>
+      </div>
+    </div>
+    <a href="mailto:info@example.com" class="btn-primary">Request an Appointment</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="logo-footer">Dr<span>.</span> Surgeon</div>
+    <p>Board-Certified Plastic &amp; Reconstructive Surgeon</p>
+    <p style="margin-top: 1rem; font-size: 0.7rem;">© 2026 All Rights Reserved. The information on this site is not intended as medical advice.</p>
+  </div>
+</footer>
+
+<script>
+// Navbar scroll effect
+const nav = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// Fade-in on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// Close mobile menu on link click
+document.querySelectorAll('nav a').forEach(a => {
+  a.addEventListener('click', () => {
+    document.querySelector('nav ul').classList.remove('open');
+  });
+});
+</script>
+
+</body>
+</html>
